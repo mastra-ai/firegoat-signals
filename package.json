@@ -1,0 +1,21 @@
+{
+  "name": "firegoat-signals",
+  "version": "0.1.0",
+  "description": "Mastra Code plugin that notifies a conversation of Firegoat events",
+  "type": "module",
+  "private": true,
+  "packageManager": "pnpm@12.6.0+sha512.3ef68f951cb111ac204b4a5a16f0b2ddf0da56a96e0413e81d855d9f0b55ef926714709028e1cd00c405c2c5fb7b9e8ec4dc46777c805d0373c2f2ff00fd20ec",
+  "exports": "./src/index.ts",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "smoke": "node scripts/smoke.ts"
+  }
+}

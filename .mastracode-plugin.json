@@ -1,0 +1,9 @@
+{
+  "plugins": [
+    {
+      "id": "firegoat-signals",
+      "name": "Firegoat Signals",
+      "entry": "src/index.ts"
+    }
+  ]
+}

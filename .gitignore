@@ -1,0 +1,4 @@
+node_modules/
+.env
+.mastracode/
+.firegoat-signals.json
